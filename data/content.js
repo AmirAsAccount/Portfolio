@@ -50,6 +50,14 @@ export const items = [
   {
     status: "current",
     type: "Activities",
+    title: "Wildhacks tech team",
+    meta: "Northwestern University · 2026 - Present",
+    body: "Tested and helped to develop the wildhacks dashboard and website for the 2027 hackathon.",
+    skills: ["Software Engineering"],
+  },
+  {
+    status: "current",
+    type: "Activities",
     title: "Emerging Coders",
     meta: "Northwestern University · 2025 - Present",
     body: "Member of Northwestern's student community for students early in their computing journey.",

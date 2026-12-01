@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About | Amir Abdulkadir</title>
+  <meta name="description" content="Amir Abdulkadir: Computer Science at Northwestern, focused on systems and security." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="base.css" />
+</head>
+<body>
+  <!-- Ambient background (becomes <Background /> in Next.js) -->
+  <div class="bg" aria-hidden="true">
+  </div>
+
+  <!-- Page-change overlay: parked off-screen, GSAP animates it later -->
+  <div class="page-transition" aria-hidden="true"></div>
+
+  <!-- Navigation (becomes <Nav /> in layout.js; <a> becomes <Link>) -->
+  <header class="nav">
+    <a href="base.html" class="nav__logo">amir<span>.</span>a<span>.</span>account</a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="base.html" class="nav__link is-active" aria-current="page">About</a>
+      <a href="working-on.html" class="nav__link">Working On</a>
+      <a href="completed.html" class="nav__link">Completed</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <!-- HERO -->
+    <section class="section">
+      <p class="eyebrow reveal">About Me</p>
+      <h1 class="page-title reveal">
+        <span class="greeting-wrap"><span class="greeting outline"
+          data-greetings="Hello|مرحبا|Hola|Bonjour|Salaam|Ciao|Hallo|Olá|こんにちは|Hey there">Hello</span></span>, I&rsquo;m Amir.
+      </h1>
+      <p class="lead reveal">
+        Computer Science student at Northwestern University focused on systems and security,
+        working toward a career in cybersecurity and cloud security architecture, where technical
+        depth meets business strategy.
+        <!-- TODO: replace with your full description -->
+      </p>
+      <div class="btn-row reveal">
+        <a href="working-on.html" class="btn btn--solid">See what I'm building &rarr;</a>
+        <a href="#" class="btn">Resume</a>       <!-- TODO: link resume PDF -->
+        <a href="#" class="btn">GitHub</a>       <!-- TODO -->
+        <a href="#" class="btn">LinkedIn</a>     <!-- TODO -->
+      </div>
+    </section>
+
+    <!-- SCHOOLING -->
+    <section class="section">
+      <h2 class="section-title reveal">Schooling</h2>
+      <ul>
+        <li class="list-row reveal">
+          <div class="list-row__main">
+            <strong>Northwestern University, Weinberg College of Arts &amp; Sciences</strong>
+            <span>B.A./M.S. Computer Science (Systems &amp; Security) &middot; Minor in Business Institutions</span>
+          </div>
+          <span class="list-row__date">Expected 2029</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section class="section">
+      <h2 class="section-title reveal">Certifications</h2>
+      <ul>
+        <li class="list-row reveal">
+          <div class="list-row__main">
+            <strong>Certification Name</strong>
+            <span>Issuing organization</span>
+          </div>
+          <span class="list-row__date">Year</span>
+        </li>
+        <li class="list-row reveal">
+          <div class="list-row__main">
+            <strong>Certification Name</strong>
+            <span>Issuing organization</span>
+          </div>
+          <span class="list-row__date">Year</span>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>&copy; 2026 Amir Abdulkadir</span>
+    <span>Built with HTML + CSS &rarr; Next.js + GSAP soon</span>
+  </footer>
+</body>
+</html>

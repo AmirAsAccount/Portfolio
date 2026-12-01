@@ -2,7 +2,7 @@
 
 Personal portfolio for Amir Abdulkadir, a Computer Science student at Northwestern University (Weinberg College) focused on systems and security.
 
-**Stack:** Next.js 16 (App Router) · React 19 · GSAP 3 with `@gsap/react` · plain CSS
+**Stack:** Next.js 16 (App Router) · React 19 · GSAP 3 with `@gsap/react` · plain CSS · Deployed on Vercel
 
 ## Pages
 
